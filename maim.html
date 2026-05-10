@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشاريعي | عرفة سيد</title>
+     <link rel="shortcut icon" href="images/image.webp" type="image/x-icon">
+
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    
+
+    <header>
+        <div class="head">
+            <a href="index.html" class="back-home-link">الرئيسية</a>
+            <div class="logo">Projectes</div>
+        </div>
+        <button id="dark-mode-toggle" class="dark-mode-btn">
+    <i class="fas fa-moon"></i> </button>
+    </header>
+
+    <section class="portfolio-section">
+        <h2 class="section-title">آخر أعمالي في المونتاج</h2>
+
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="video-container">
+                    <video controls poster="images/Arafa.webp">
+                        <source src="videos/Arafa.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديو.
+                    </video>
+                </div>
+                <div class="project-info">
+                    <h3>فيديو قصير (Reels)</h3>
+                    <p>صناعة محتوى بصري لمنصات التواصل الاجتماعي باحترافية.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="video-container">
+                    <video controls poster="images/Arafa.webp">
+                        <source src="videos/mahmoud.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديو.
+                    </video>
+                </div>
+                <div class="project-info">
+                    <h3>مونتاج احترافي</h3>
+                    <p>تنسيق مشاهد وتصحيح ألوان لزيادة التفاعل على المحتوى.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="video-container">
+                    <img src="images/project2.webp" alt="قريباً" class="coming-soon-img">
+                    <div class="overlay">قريباً</div>
+                </div>
+                <div class="project-info">
+                    <h3>مشروع وثائقي</h3>
+                    <p>جاري العمل على إضافة المؤثرات الصوتية والسينمائية.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="navigation-area">
+            <a href="index.html" class="back-btn">العودة للرئيسية</a>
+        </div>
+    </section>
+
+    <div class="social-footer">
+        <a href="https://www.facebook.com/share/18jn5zR9T3/" target="_blank" class="social-icon facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/arafaawy?utm_source=qr&igsh=MTJ4NTZwZHlyeWloYg==" target="_blank" class="social-icon insta">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@arafaawy?_r=1&_t=ZS-96EyxmrLy32" target="_blank" class="social-icon tiktok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/201154682742" target="_blank" class="social-icon whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <a href="https://wa.me/201154682742" class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <footer class="creative-footer">
+    <p>بصمة إبداعية وتطوير 
+        <span class="dev-name">المبرمج محمد جمال</span> 
+        <span class="sparkle">✨</span>
+    <p class="dev-phone">تواصل معي: 01126922481</p>
+
+    </p>
+</footer>
+<script>
+    const toggleBtn = document.getElementById('dark-mode-toggle');
+const body = document.body;
+const icon = toggleBtn.querySelector('i');
+
+toggleBtn.onclick = function() {
+    body.classList.toggle('dark-theme');
+    
+    // تغيير الأيقونة بين القمر والشمس
+    if(body.classList.contains('dark-theme')) {
+        icon.classList.replace('fa-moon', 'fa-sun');
+    } else {
+        icon.classList.replace('fa-sun', 'fa-moon');
+    }
+}
+</script>
+
+
+
+</body>
+</html>
